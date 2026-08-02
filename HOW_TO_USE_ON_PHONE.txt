@@ -1,0 +1,70 @@
+╔══════════════════════════════════════════════════════════╗
+║        📱 PHONE + LAPTOP DONO PE CHALAO                  ║
+╠══════════════════════════════════════════════════════════╣
+
+LAPTOP & PHONE DONO SAME WIFI PE HONE CHAHIYE — YA NGROK USE KARO
+
+══════════════════════════════════════
+OPTION 1: SAME WIFI (SABSE AASAAN)
+══════════════════════════════════════
+
+Step 1 → Laptop pe run karo:
+   npm start
+
+Step 2 → Laptop ka Local IP pata karo:
+   Windows: cmd mein type karo →  ipconfig
+            "IPv4 Address" dhundho (e.g. 192.168.1.5)
+   Mac/Linux: terminal mein →     ifconfig | grep inet
+              ya                  hostname -I
+
+Step 3 → Phone ke browser mein type karo:
+   http://192.168.1.5:3000
+   (apna actual IP daalo)
+
+Step 4 → Enjoy! Dono same room mein chat karo 🎉
+
+══════════════════════════════════════
+OPTION 2: NGROK (KAHI SE BHI CHALAO)
+══════════════════════════════════════
+
+Step 1 → Free account: https://dashboard.ngrok.com/signup
+Step 2 → Apna Authtoken copy karo
+
+Step 3 → Run karo:
+   Windows CMD:   set NGROK_AUTHTOKEN=your_token && node tunnel.js
+   Windows PS:    $env:NGROK_AUTHTOKEN="your_token"; node tunnel.js
+   Mac/Linux:     NGROK_AUTHTOKEN=your_token node tunnel.js
+
+Step 4 → Terminal mein milega:
+   URL: https://xxxx.ngrok-free.app
+
+Step 5 → Woh URL phone pe kholo — done! ✅
+         Dosto ko bhi share kar sakte ho
+
+══════════════════════════════════════
+PHONE PE "APP JAISA" SAVE KARO
+══════════════════════════════════════
+
+Android (Chrome):
+   1. URL kholo
+   2. 3-dot menu → "Add to Home Screen"
+   3. "Add" press karo
+   → Home screen pe app icon aa jaayega!
+
+iPhone (Safari):
+   1. URL kholo (Safari mein)
+   2. Share button (bottom bar) → "Add to Home Screen"
+   3. "Add" press karo
+   → Home screen pe app icon aa jaayega!
+
+══════════════════════════════════════
+TIPS
+══════════════════════════════════════
+
+✅ Server laptop pe hi chalega (Node.js)
+✅ Phone sirf browser se connect hoga
+✅ Laptop band mat karo jab tak chat karna ho
+✅ Ek Room ID banao, sab ko share karo — sab chat kar sakte hain
+✅ Room ka password laga sakte ho (optional)
+✅ ngrok free plan pe 1 tunnel = 1 URL at a time
+
